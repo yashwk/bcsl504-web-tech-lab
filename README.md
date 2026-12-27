@@ -7,7 +7,7 @@ Academic Year: 2026-2027
 ## Assignment 1 - Multi-Page Resume & Bio-Data Website
 - Files: `index.html`, `biodata.html`, `style.css`
 - Stack: HTML5, CSS3, JavaScript, jQuery 3.7.1
-- Live URL (GitHub Pages): https://yashwk.github.io/bcsl504-web-tech-lab/
+- Live URL (GitHub Pages): https://yashwk.me/bcsl504-web-tech-lab/
 
 ## Assignment 2 - Online Student Registration Form
 - File: `register.php`
