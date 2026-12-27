@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Kuruva Yashwanth Kumar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <nav>
+    <span class="brand">KYK // PORTFOLIO</span>
+    <div class="nav-links">
+      <a href="index.html" class="active">Resume</a>
+      <a href="biodata.html">Bio-Data</a>
+      <button id="themeBtn" type="button">Dark Mode</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="profile-header">
+      <div class="avatar">KYK</div>
+      <div>
+        <h1>Kuruva Yashwanth Kumar</h1>
+        <p class="subtitle">B.E. Computer Science &amp; Engineering | USN: 1MV24CS094</p>
+        <p class="contact-row">
+          <a href="#" id="copyEmail">yashwkk@gmail.com</a> &middot;
+          +91 98765 43210 &middot;
+          Yelahanka, Bengaluru &middot;
+          <a href="https://yashwk.me" target="_blank" rel="noopener">yashwk.me</a> &middot;
+          <a href="https://github.com/yashwk" target="_blank" rel="noopener">github.com/yashwk</a>
+        </p>
+      </div>
+    </header>
+
+    <section class="objective-box">
+      <h2>Career Objective</h2>
+      <p style="margin:0;font-size:14px;">
+        Computer Science undergraduate at Sir M. Visvesvaraya Institute of Technology passionate about
+        systems programming, machine learning infrastructure, and full-stack web engineering. Seeking
+        to build reliable, high-performance software that solves real-world problems.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Year</th>
+            <th>Status / Board</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>B.E. in Computer Science &amp; Engineering</strong></td>
+            <td>Sir M. Visvesvaraya Institute of Technology, Bengaluru</td>
+            <td>2024 - 2028</td>
+            <td>5th Semester (Pursuing)</td>
+          </tr>
+          <tr>
+            <td><strong>Pre-University (Class XII)</strong></td>
+            <td>Karnataka PU Board</td>
+            <td>2022 - 2024</td>
+            <td>Science (PCMC)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <div class="grid-two">
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="card">
+          <h3>Languages</h3>
+          <span class="tag">C++20 / C++23</span>
+          <span class="tag">Python</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">PHP</span>
+          <span class="tag">CUDA</span>
+          <span class="tag">SQL</span>
+        </div>
+        <div class="card">
+          <h3>Web &amp; Systems</h3>
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">jQuery</span>
+          <span class="tag">Vulkan</span>
+          <span class="tag">Linux</span>
+          <span class="tag">Git &amp; GitHub</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected Projects</h2>
+        <div class="card">
+          <h3>Mosaic - Tiered LLM Inference Engine</h3>
+          <p>Runs large MoE language models on consumer 8 GB VRAM GPUs using mmap streaming, AVX2 kernels, and LRU caching.</p>
+        </div>
+        <div class="card">
+          <h3>StrikeEngine &amp; StrikeCEM</h3>
+          <p>Data-oriented 6-DOF aerospace simulation engine in C++23 and CUDA-accelerated Physical Optics RCS generator.</p>
+        </div>
+        <div class="card">
+          <h3>libxtm - Terrain Compression Library</h3>
+          <p>C++20 geospatial elevation codec with adaptive predictive coding and sub-millisecond ROI decoding.</p>
+        </div>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      Web Technology Lab (BCSL504) &middot; Assignment 1 &middot; Hosted on GitHub Pages
+    </footer>
+  </main>
+
+  <div class="toast" id="toast">Email copied to clipboard!</div>
+
+  <script>
+    $(function () {
+      $("#themeBtn").on("click", function () {
+        $("body").toggleClass("dark");
+        const isDark = $("body").hasClass("dark");
+        $(this).text(isDark ? "Light Mode" : "Dark Mode");
+      });
+
+      $("#copyEmail").on("click", function (e) {
+        e.preventDefault();
+        navigator.clipboard?.writeText("yashwkk@gmail.com");
+        $("#toast").stop(true, true).fadeIn(200).delay(1600).fadeOut(300);
+      });
+    });
+  </script>
+</body>
+</html>

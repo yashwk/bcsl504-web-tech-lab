@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio-Data | Kuruva Yashwanth Kumar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <nav>
+    <span class="brand">KYK // PORTFOLIO</span>
+    <div class="nav-links">
+      <a href="index.html">Resume</a>
+      <a href="biodata.html" class="active">Bio-Data</a>
+      <button id="themeBtn" type="button">Dark Mode</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="profile-header">
+      <div class="avatar">KYK</div>
+      <div>
+        <h1>Personal Bio-Data</h1>
+        <p class="subtitle">Kuruva Yashwanth Kumar &middot; USN: 1MV24CS094</p>
+        <p class="contact-row">Department of Computer Science &amp; Engineering, Sir MVIT, Bengaluru</p>
+      </div>
+    </header>
+
+    <section>
+      <h2>Personal Information</h2>
+      <table class="bio-table">
+        <tbody>
+          <tr><th>Full Name</th><td>Kuruva Yashwanth Kumar</td></tr>
+          <tr><th>USN</th><td>1MV24CS094</td></tr>
+          <tr><th>Institution</th><td>Sir M. Visvesvaraya Institute of Technology, Bengaluru</td></tr>
+          <tr><th>Program &amp; Semester</th><td>B.E. in Computer Science &amp; Engineering (5th Semester)</td></tr>
+          <tr><th>Gender</th><td>Male</td></tr>
+          <tr><th>Email Address</th><td>yashwkk@gmail.com</td></tr>
+          <tr><th>Phone Number</th><td>+91 98765 43210</td></tr>
+          <tr><th>Nationality</th><td>Indian</td></tr>
+          <tr><th>Languages Known</th><td>Telugu, English, Hindi, Kannada</td></tr>
+          <tr><th>Address</th><td>Yelahanka, Bengaluru, Karnataka, India</td></tr>
+          <tr><th>Interests &amp; Hobbies</th><td>Coding, Skating, Systems Programming, Technical Writing</td></tr>
+          <tr><th>Website / GitHub</th><td>yashwk.me &middot; github.com/yashwk</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="declaration">
+      <h2>Declaration</h2>
+      <p style="margin:0 0 10px;">
+        I hereby declare that the information provided above is true and accurate to the best
+        of my knowledge and belief.
+      </p>
+      <p style="margin:0;">
+        <strong>Place:</strong> Bengaluru &nbsp;|&nbsp;
+        <strong>Date:</strong> 28 December 2026 &nbsp;|&nbsp;
+        <strong>Signature:</strong> Kuruva Yashwanth Kumar
+      </p>
+    </section>
+
+    <footer class="site-footer">
+      Web Technology Lab (BCSL504) &middot; Assignment 1 &middot; Hosted on GitHub Pages
+    </footer>
+  </main>
+
+  <script>
+    $(function () {
+      $("#themeBtn").on("click", function () {
+        $("body").toggleClass("dark");
+        $(this).text($("body").hasClass("dark") ? "Light Mode" : "Dark Mode");
+      });
+    });
+  </script>
+</body>
+</html>
